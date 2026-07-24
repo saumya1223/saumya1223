@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently a B.Tech final year student at GLA UNVIVERSITY, MATHURA
+I'm currently a B.Tech final year student at GLA UNIVERSITY, MATHURA
 
 
 ## 🌐 Socials:
